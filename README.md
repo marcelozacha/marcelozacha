@@ -151,7 +151,7 @@ Projetos com desafios diferentes, comunicação, liderança, tecnologia em momen
 
 | Projeto | Descrição |
 | :--- | :--- |
-| UsabraVision | Projetos com Machine Learning para predição de Churn, Sistemas de visão computacional para classificação e integrados com RAG e LLM. Sistemas de agenticos para triagem e tratamento de chamados/tickets com Human in the loop, sistemas de analise de sentimentos, classificação, RAG e bancos de dados vetoriais e realcionais, construção de tools, guardrails e onservabilidade. Python, Langchain, Langgraph, ChormaDB, PostgreSQL, n8n, modelos de fundação  |
+| UsabraVision | Projetos com Machine Learning para predição de Churn, Sistemas de visão computacional com deeplearning e modelos de fundação com API e Locaispara classificação e integrados com RAG e LLM. Sistemas de agenticos para triagem e tratamento de chamados/tickets com Human in the loop, sistemas de analise de sentimentos, classificação, RAG e bancos de dados vetoriais e relacionais, construção de tools, guardrails e observabilidade. Python, Langchain, Langgraph, ChormaDB, PostgreSQL, n8n, modelos de fundação. Builder reduzindo necessidade de design com Loveble, copilot e gemini |
 | Aprimora | Sistema educacional para ensino de Matemática e Português, projeto com IA adaptativa, conversacional e integração bancos de dados, cache, migração de SQL server para postgreSQL e projetos complementares em backend cloud AWS, com c#, asp.net, API Rest, Node.js, relatórios e automação. Registro de Patente INPI |
 | Pense+ | Integração com Aprimora, sustentação. Projeto asp.net, c# integração de APIs, PostgreSQL e cloud AWS. Registro de Patente INPI|
 | O Boticário | Projetos em SQL server, microserviços, impressão de etiquetas zebra, sistemas de vendas |
