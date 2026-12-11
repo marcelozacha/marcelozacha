@@ -189,9 +189,10 @@ Minha experiência inclui iniciativas de tecnologia educacional, como **Aprimora
 <div align="center">
 
 ### 📬 Contato e Presença Profissional
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-lampe-zacharias-b01201/)
 [![GitHub](https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marcelozacha)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Zaka0001-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Zaka0001)
+[![Lattes](https://img.shields.io/badge/Curr%C3%ADculo%20Lattes-CNPq-004A8D?style=for-the-badge)](https://busca-cv-lattes.cnpq.br/curriculo/9202025705412643)
 
 **Curitiba · Paraná · Brasil**
 
