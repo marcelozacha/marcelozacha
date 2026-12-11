@@ -2,7 +2,7 @@ name: generate animation
 
 on:
   schedule: # roda automaticamente a cada 12 horas
-    - cron: "0 */12 * * *"
+     - cron: "0 0 * * 0" # roda 1x por semana (todo domingo)
   workflow_dispatch: # permite rodar manualmente
   push:
     branches:
