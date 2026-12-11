@@ -227,3 +227,5 @@ Minha experiência inclui iniciativas de tecnologia educacional, como **Aprimora
 *Engenharia de software sólida. Inteligência artificial aplicada. Aprendizado contínuo.*
 
 </div>
+
+![Snake animation](https://github.com/<seu-usuario>/<seu-usuario>/blob/output/github-contribution-grid-snake.svg)
