@@ -57,4 +57,145 @@ Tenho interesse especial na interseção entre **Engenharia de Software e Engenh
         <li>Visão computacional, classificação e reconhecimento de padrões.</li>
         <li>Modelagem preditiva, incluindo estudos de churn.</li>
         <li>Preparação de dados, experimentação e avaliação de modelos.</li>
-        <li>Métricas:
+        <li>Métricas: Accuracy, Precision, Recall, F1-score, ROC/AUC.</li>
+        <li>APIs para disponibilização e inferência de modelos.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Generative AI · LLM · RAG · Agentes</h3>
+      <p>
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph" />
+        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+        <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+      </p>
+      <ul>
+        <li>Large Language Models (LLMs) e integração com modelos locais e APIs.</li>
+        <li>Retrieval-Augmented Generation (RAG), busca vetorial e híbrida.</li>
+        <li>Agentes, tool calling, workflows e orquestração.</li>
+        <li>Memória, estado, checkpointing e Human-in-the-Loop.</li>
+        <li>Guardrails, avaliação, rastreabilidade e observabilidade.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Software Engineering · Backend · Arquitetura</h3>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+        <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+        <img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+      </p>
+      <ul>
+        <li>Backend corporativo, APIs REST e integração de sistemas.</li>
+        <li>Clean Architecture, SOLID e Design Patterns.</li>
+        <li>Persistência, modelagem relacional e Entity Framework.</li>
+        <li>Autenticação e autorização: JWT e RBAC.</li>
+        <li>Testes, manutenção, sustentação e evolução de aplicações.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 Applied AI · Prototipação · Data Apps</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+        <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square" alt="Gradio" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      </p>
+      <ul>
+        <li>Aplicações interativas para demonstração e consumo de modelos.</li>
+        <li>Notebooks de estudo, experimentação e análise de dados.</li>
+        <li>Prototipação de soluções de IA.</li>
+        <li>Containerização, configuração por ambiente e observabilidade.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### 💡 Product Thinking · Innovation
+
+`Business Model Canvas` · `Double Diamond` · `Design Thinking` · `Proposta de Valor` · `Validação de Hipóteses`
+
+> Essas práticas complementam a engenharia: ajudam a conectar decisões técnicas às necessidades de usuários, produtos e negócios.
+
+---
+
+## 📌 Projetos em Destaque
+
+| Projeto | Foco |
+| :--- | :--- |
+| [**agente_RelaoMusgo**](https://github.com/marcelozacha/agente_RelaoMusgo) | Agente com LangGraph, ReAct, ferramentas, memória e observabilidade |
+| [**agent_banco_clean_api_interface**](https://github.com/marcelozacha/agent_banco_clean_api_interface) | Agente integrado a API, serviços e interface |
+| [**agente_compra_acoes_tela_aprovacao**](https://github.com/marcelozacha/agente_compra_acoes_tela_aprovacao) | Human-in-the-Loop, aprovação humana e retomada de execução |
+| [**agent_banco**](https://github.com/marcelozacha/agent_banco) | Agentes, ferramentas e fluxos aplicados a cenário bancário |
+
+🔗 **Mais projetos:** [github.com/marcelozacha](https://github.com/marcelozacha)
+
+*Esta seleção será ampliada com projetos de visão computacional, modelos preditivos, APIs de inferência, aplicações .NET e Node.js, notebooks e demonstrações com Gradio e Streamlit.*
+
+---
+
+## 🏢 Experiência Profissional
+
+Mais de duas décadas trabalhando com desenvolvimento de software, arquitetura, integração, análise técnica e sustentação de sistemas em contextos corporativos.
+
+**Empresas e organizações com as quais construí minha trajetória:**
+
+<p align="center">
+  <a href="https://www.positivotecnologia.com.br/"><img src="https://img.shields.io/badge/Positivo%20Tecnologia-005A9C?style=for-the-badge" alt="Positivo Tecnologia" /></a>
+  <a href="https://www.bematech.com.br/"><img src="https://img.shields.io/badge/Bematech-333333?style=for-the-badge" alt="Bematech" /></a>
+  <a href="https://www.cinq.com/"><img src="https://img.shields.io/badge/CINQ%20Technologies-0072C6?style=for-the-badge" alt="CINQ Technologies" /></a>
+  <a href="https://www.taos.com/"><img src="https://img.shields.io/badge/Taos%20Technologies-333333?style=for-the-badge" alt="Taos Technologies" /></a>
+  <a href="https://www.disys.com/"><img src="https://img.shields.io/badge/DISYS-444444?style=for-the-badge" alt="DISYS" /></a>
+  <a href="https://www.paradigmatecnologia.com.br/"><img src="https://img.shields.io/badge/Paradigma%20Tecnologia-006B55?style=for-the-badge" alt="Paradigma Tecnologia" /></a>
+  <a href="https://www.sofhar.com.br/"><img src="https://img.shields.io/badge/Sofhar-555555?style=for-the-badge" alt="Sofhar" /></a>
+  <a href="https://stefanini.com/"><img src="https://img.shields.io/badge/Stefanini-0072CE?style=for-the-badge" alt="Stefanini" /></a>
+  <a href="https://www.votorantimcimentos.com.br/"><img src="https://img.shields.io/badge/Votorantim%20Cimentos-005A9C?style=for-the-badge" alt="Votorantim Cimentos" /></a>
+  <a href="https://www.divero.com.br/"><img src="https://img.shields.io/badge/Divero%20Tecnologia-555555?style=for-the-badge" alt="Divero Tecnologia" /></a>
+</p>
+
+Minha experiência inclui iniciativas de tecnologia educacional, como **Aprimora** e **Pense+**, além de atuação em contextos de indústria, varejo, tecnologia e serviços.
+
+> **Nota sobre confidencialidade:** Em projetos corporativos sujeitos a NDA, compartilho apenas descrições gerais de contexto, arquitetura e aprendizados, sem expor código ou informações proprietárias.
+
+---
+
+## 🎓 Formação Acadêmica
+
+| Formação | Instituição | Status / Ano |
+| :--- | :--- | :--- |
+| **Mestrado Profissional em Inteligência Computacional** | UTFPR | Em andamento |
+| **Especialização em Inteligência Artificial Aplicada** | UFPR | 2024 |
+| **Bacharelado em Ciência da Computação** | UTP/PR | Concluído |
+| **Técnico em Processamento de Dados** | Formação Técnica | Concluído |
+
+---
+
+## 🧭 Como explorar este GitHub
+
+- **Projetos de IA:** agentes, LLMs, RAG, ML e DL.
+- **Engenharia de Software:** backend, APIs, arquitetura e padrões de projeto.
+- **Experimentação:** notebooks, protótipos e estudos acadêmicos.
+- **Aplicações:** demonstrações interativas e serviços de inferência.
+
+---
+
+<div align="center">
+
+### 📬 Contato e Presença Profissional
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-lampe-zacharias-b01201/)
+[![GitHub](https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marcelozacha)
+
+**Curitiba · Paraná · Brasil**
+
+---
+
+*Engenharia de software sólida. Inteligência artificial aplicada. Aprendizado contínuo.*
+
+</div>
