@@ -33,12 +33,12 @@ Minha atuação combina experiência prática em engenharia de software com form
 Tenho interesse especial na interseção entre **Engenharia de Software e Engenharia de IA**: transformar modelos e experimentos em aplicações úteis, integráveis, observáveis e sustentáveis.
 
 
-- **Backend & Integração:** desenvolvimento de APIs, bancos de dados e comunicação entre sistemas corporativos.
-- **Arquitetura:** análise técnica, padrões de projeto e resolução de problemas complexos.
-- **AI & ML Engineering:** aplicações de ML/DL e serviços de inferência em produção.
-- **Agentic Systems:** LLMs, RAG, orquestração de workflows e Human-in-the-Loop.
-- **Sustentação:** Análise e diagnóstico, estabilidade e evolução de sistemas críticos.
-- **Colaboração:** atuação com equipes multidisciplinares e distribuídas.
+- Desenvolvimento backend, APIs e integração entre sistemas.
+- Arquitetura de software, análise técnica e resolução de problemas complexos.
+- Aplicações de ML/DL e serviços de inferência.
+- LLMs, RAG, agentes, orquestração e Human-in-the-Loop.
+- Sustentação, diagnóstico e evolução de sistemas corporativos.
+- Colaboração com equipes multidisciplinares e distribuídas.
   
 
 ---
