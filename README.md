@@ -125,6 +125,7 @@ Tenho interesse especial na interseção entre **Engenharia de Software e Engenh
 ### 💡 Product Thinking · Innovation
 
 `Business Model Canvas` · `Double Diamond` · `Design Thinking` · `Proposta de Valor` · `Validação de Hipóteses`
+Ferramentas como Miro, Clickup e outras para gestão de tarefas e kanban e desenvolvimento ágil.
 
 > Essas práticas complementam a engenharia: ajudam a conectar decisões técnicas às necessidades de usuários, produtos e negócios.
 
