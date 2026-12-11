@@ -147,7 +147,8 @@ contextos corporativos.
 
 **Empresas e organizações com as quais construí minha trajetória:**
 
-::: {align="center"}
+<p align="center">
+
 [![Positivo
 Tecnologia](https://img.shields.io/badge/Positivo%20Tecnologia-Experi%C3%AAncia-005A9C?style=for-the-badge)](https://www.positivotecnologia.com.br/)
 [![Bematech](https://img.shields.io/badge/Bematech-Experi%C3%AAncia-333333?style=for-the-badge)](https://www.bematech.com.br/)
@@ -160,7 +161,8 @@ Tecnologia](https://img.shields.io/badge/Positivo%20Tecnologia-Experi%C3%AAncia-
 [![Votorantim
 Cimentos](https://img.shields.io/badge/Votorantim%20Cimentos-Experi%C3%AAncia-005A9C?style=for-the-badge)](https://www.votorantimcimentos.com.br/)
 [![Divero](https://img.shields.io/badge/Divero%20Tecnologia-Experi%C3%AAncia-555555?style=for-the-badge)](https://www.divero.com.br/)
-:::
+
+</p>
 
 Minha experiência inclui iniciativas de tecnologia educacional, como
 **Aprimora** e **Pense+**, além de atuação em contextos de indústria,
