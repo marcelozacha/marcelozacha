@@ -10,8 +10,8 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-marcelozacha-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marcelozacha)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcelo%20Lampe%20Zacharias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-lampe-zacharias-b01201/)
-[![UFPR](https://img.shields.io/badge/Especializa%C3%A7%C3%A3o-IA%20Aplicada-006B3F?style=for-the-badge)]([https://www.ufpr.br/](https://iaa.ufpr.br/curso.html)
-[![UTFPR](https://img.shields.io/badge/Mestrado-Intelig%C3%AAncia%20Computacional-005A9C?style=for-the-badge)]([https://www.utfpr.edu.br/](https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgi-multicampi)
+[![UFPR](https://img.shields.io/badge/Especializa%C3%A7%C3%A3o-IA%20Aplicada-006B3F?style=for-the-badge)](https://iaa.ufpr.br/curso.html)
+[![UTFPR](https://img.shields.io/badge/Mestrado
 
 <br/>
 
