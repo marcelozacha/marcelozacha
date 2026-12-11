@@ -26,7 +26,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Engenheiro de Software com mais de experiência em desenvolvimento de sistemas, arquitetura de software, integração de aplicações e sustentação de ambientes corporativos em constante evolução.
+Engenheiro de Software com mais de experiência em desenvolvimento de sistemas, arquitetura de software, integração de aplicações e sustentação de ambientes corporativos, sistemas SAAS, B2B, B2C em constante evolução.
 
 Minha atuação combina experiência prática em engenharia de software com formação e projetos em **Inteligência Artificial**, incluindo Machine Learning, Deep Learning, LLMs, RAG e sistemas baseados em agentes.
 
