@@ -228,4 +228,8 @@ Minha experiência inclui iniciativas de tecnologia educacional, como **Aprimora
 
 </div>
 
-![Snake animation](https://github.com/<seu-usuario>/<seu-usuario>/blob/output/github-contribution-grid-snake.svg)
+<div align="center">
+
+  ![Snake animation](https://github.com/marcelozacha/marcelozacha/blob/output/github-contribution-grid-snake.svg)
+
+</div>
