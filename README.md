@@ -26,18 +26,20 @@
 
 ## 👨‍💻 Sobre mim
 
-Engenheiro de Software com mais de **20 anos de experiência** em desenvolvimento de sistemas, arquitetura de software, integração de aplicações e sustentação de ambientes corporativos.
+Engenheiro de Software com mais de experiência em desenvolvimento de sistemas, arquitetura de software, integração de aplicações e sustentação de ambientes corporativos em constante evolução.
 
 Minha atuação combina experiência prática em engenharia de software com formação e projetos em **Inteligência Artificial**, incluindo Machine Learning, Deep Learning, LLMs, RAG e sistemas baseados em agentes.
 
 Tenho interesse especial na interseção entre **Engenharia de Software e Engenharia de IA**: transformar modelos e experimentos em aplicações úteis, integráveis, observáveis e sustentáveis.
 
-- **Backend & Integração:** desenvolvimento de APIs e comunicação entre sistemas corporativos.
+
+- **Backend & Integração:** desenvolvimento de APIs, bancos de dados e comunicação entre sistemas corporativos.
 - **Arquitetura:** análise técnica, padrões de projeto e resolução de problemas complexos.
 - **AI & ML Engineering:** aplicações de ML/DL e serviços de inferência em produção.
 - **Agentic Systems:** LLMs, RAG, orquestração de workflows e Human-in-the-Loop.
-- **Sustentação:** diagnóstico, estabilidade e evolução de sistemas críticos.
+- **Sustentação:** Análise e diagnóstico, estabilidade e evolução de sistemas críticos.
 - **Colaboração:** atuação com equipes multidisciplinares e distribuídas.
+  
 
 ---
 
@@ -128,7 +130,7 @@ Tenho interesse especial na interseção entre **Engenharia de Software e Engenh
 
 ---
 
-## 📌 Projetos em Destaque
+## 📌 Projetos Pessoais
 
 | Projeto | Foco |
 | :--- | :--- |
@@ -140,6 +142,27 @@ Tenho interesse especial na interseção entre **Engenharia de Software e Engenh
 🔗 **Mais projetos:** [github.com/marcelozacha](https://github.com/marcelozacha)
 
 *Esta seleção será ampliada com projetos de visão computacional, modelos preditivos, APIs de inferência, aplicações .NET e Node.js, notebooks e demonstrações com Gradio e Streamlit.*
+
+
+## 📌 Alguns Projetos Corporativos que desenvolvi ou participei do projeto, desenvolvimento e sustentação
+
+Em todos os projetos houveram desafios e soluções de problemas complexos relacionados a segmentos como educação, indústria e varejo. No desenho, projeto, arquitetura implementação e sustentação. Trazendo melhorias de funcionalidades, performance. Integração e colaboração de times, gestão e entrega de projetos de vários portes.
+Projetos com desafios diferentes, comunicação, liderança, tecnologia em momentos e transições tecnológicas diferentes.
+
+| Projeto | Descrição |
+| :--- | :--- |
+| UsabraVision | Projetos com Machine Learning para predição de Churn, Sistemas de visão computacional para classificação e integrados com RAG e LLM. Sistemas de agenticos para triagem e tratamento de chamados/tickets com Human in the loop, sistemas de analise de sentimentos, classificação, RAG e bancos de dados vetoriais e realcionais, construção de tools, guardrails e onservabilidade. Python, Langchain, Langgraph, ChormaDB, PostgreSQL, n8n, modelos de fundação  |
+| Aprimora | Sistema educacional para ensino de Matemática e Português, projeto com IA adaptativa, conversacional e integração bancos de dados, cache, migração de SQL server para postgreSQL e projetos complementares em backend cloud AWS, com c#, asp.net, API Rest, Node.js, relatórios e automação. Registro de Patente INPI |
+| Pense+ | Integração com Aprimora, sustentação. Projeto asp.net, c# integração de APIs, PostgreSQL e cloud AWS. Registro de Patente INPI|
+| O Boticário | Projetos em SQL server, microserviços, impressão de etiquetas zebra, sistemas de vendas |
+| Taos LLC |  Sistemas de gestão de construção em Hotelaria rede Hilton. Projeto internacional. C#, asp.net, HTMl, Javascript, SQL Server, Sistemas de segurança.  |
+| Bematech/Totvs | Sistemas de backend e clientes para gestão de impressoras fiscais, faturamento, estoque. C#, Asp.net, HTML, CSS, Javascript, SQL Server, integração com sistemas ERP Oracle, Bancos de Dados Oracle. Coordenação de projetos, fornecedores e clientes, liderança técnica |
+| CINQ Technologies | Projetos para Volvo, Rentech, Boticário, Leroy merlin (desenvolvimento de ERP C#, asp.net e frameworks. Projetos para SITA de infra estrutura aerportuária. Bancos de dados diversos, integração de aplicações com ERPs SAP e Oracle |
+| Sofhar | Projetos para Volvo, Exercítos, prefeitura e sistemas de ecomerce  |
+| Stefanini| Alocação na votorantim ciments, sistemas de gerenciamento  |
+| Paradigma | Analise, projeto e desenvolvimento de sistemas de ecommerce , multimoeda, multimedida. P&D em projetos especiais como na época prêmios finep com projetos para microsoft e Saraiva editora, e ecommerce que foi premiado no Fuciona awards da microsoft, prrojtos com C#, .net, windows services, microsoft office  |
+
+
 
 ---
 
