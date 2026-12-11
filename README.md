@@ -232,5 +232,18 @@ Minha experiência inclui iniciativas de tecnologia educacional, como **Aprimora
 
 ![Snake animation](https://raw.githubusercontent.com/marcelozacha/marcelozacha/output/github-contribution-grid-snake.svg)
 
+[![GitHub Streak](https://streak-stats.demolab.com/?user=marcelozacha&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=marcelozacha&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcelozacha&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+</p>
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=marcelozacha&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+
+![Profile Views](https://komarev.com/ghpvc/?username=marcelozacha&label=Visualiza%C3%A7%C3%B5es&color=005A9C&style=for-the-badge)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Engenharia+de+Software+%26+Arquitetura;Especialista+em+IA+Aplicada+(UFPR);LLM%2C+RAG+%26+Sistemas+Multi-Agentes)](https://git.io/typing-svg)
+
 
 </div>
