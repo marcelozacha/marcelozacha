@@ -35,10 +35,10 @@ Tenho interesse especial na interseção entre **Engenharia de Software e Engenh
 
 - Desenvolvimento backend, APIs e integração entre sistemas.
 - Arquitetura de software, análise técnica e resolução de problemas complexos.
-- Aplicações de ML/DL e serviços de inferência.
-- LLMs, RAG, agentes, orquestração e Human-in-the-Loop.
-- Sustentação, diagnóstico e evolução de sistemas corporativos.
-- Colaboração com equipes multidisciplinares e distribuídas.
+- Machine Learning: modelagem, previsão e inferência.
+- AI Engineering: construção de aplicações inteligentes, LLMs, RAG, agentes, orquestração e Human-in-the-Loop, ReACT.
+- Software Architecture: arquitetura e integração de sistemas, Sustentação, diagnóstico e evolução de sistemas corporativos.
+- Product Thinking: transformar problemas de negócio em soluções tecnológicas, pensamento sistêmico e analitico.
   
 
 ---
