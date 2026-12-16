@@ -131,7 +131,7 @@ Ferramentas como Miro, Clickup e outras para gestão de tarefas e kanban e desen
 
 ---
 
-## 📌 Projetos Pessoais
+## 📌 Alguns Projetos deste Github
 
 | Projeto | Foco |
 | :--- | :--- |
@@ -139,6 +139,11 @@ Ferramentas como Miro, Clickup e outras para gestão de tarefas e kanban e desen
 | [**agent_banco_clean_api_interface**](https://github.com/marcelozacha/agent_banco_clean_api_interface) | Agente integrado a API, serviços e interface |
 | [**agente_compra_acoes_tela_aprovacao**](https://github.com/marcelozacha/agente_compra_acoes_tela_aprovacao) | Human-in-the-Loop, aprovação humana e retomada de execução |
 | [**agent_banco**](https://github.com/marcelozacha/agent_banco) | Agentes, ferramentas e fluxos aplicados a cenário bancário |
+| [**AgenteClassificacaoTexto**](https://github.com/marcelozacha/AgenteClassificacaoTexto) | Fluxo de processamento de texto construído com LangGraph e LangChain, sequencial simples, grafo com execução paralela e fallback. O pipeline recebe um texto de entrada classificação(`Notícia`, `Blog`, `Pesquisa`, `Outro`), entidades nomeadas (`Pessoa`, `Organização`, `Local`) e resumo curto. |
+| [**KnowledgeHub.API**](https://github.com/marcelozacha/KnowledgeHub.API)) | Full-stack Knowledge Hub com ASP.NET Core (.NET 11), EF Core + SQLite e React + TypeScript (Vite). Arquitetura em camadas (Clean/Onion), JWT com rotação de refresh token, RBAC granular, CRUD de conteúdos, paginação/filtros e operações assíncronas (async/await) de I/O. |
+| [**Produto_Violado**](https://github.com/marcelozacha/Produto_Violado) | Monitor de Auditoria Mercados/Mercearias/Padarias - Detecção, Classificação com Redes Neurais Convolucionais e algoritmos pré-treinados de visão computacional |
+|[**agent_banco**](https://github.com/marcelozacha/Atendimento-Automatizado-mk-2) |Sistema Multi-Agente de Triagem, RAG Híbrido e Atendimento com HITL|
+
 
 🔗 **Mais projetos:** [github.com/marcelozacha](https://github.com/marcelozacha)
 
