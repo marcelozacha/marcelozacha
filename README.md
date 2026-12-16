@@ -143,6 +143,7 @@ Ferramentas como Miro, Clickup e outras para gestão de tarefas e kanban e desen
 | [**KnowledgeHub.API**](https://github.com/marcelozacha/KnowledgeHub.API)) | Full-stack Knowledge Hub com ASP.NET Core (.NET 11), EF Core + SQLite e React + TypeScript (Vite). Arquitetura em camadas (Clean/Onion), JWT com rotação de refresh token, RBAC granular, CRUD de conteúdos, paginação/filtros e operações assíncronas (async/await) de I/O. |
 | [**Produto_Violado**](https://github.com/marcelozacha/Produto_Violado) | Monitor de Auditoria Mercados/Mercearias/Padarias - Detecção, Classificação com Redes Neurais Convolucionais e algoritmos pré-treinados de visão computacional |
 |[**agent_banco**](https://github.com/marcelozacha/Atendimento-Automatizado-mk-2) |Sistema Multi-Agente de Triagem, RAG Híbrido e Atendimento com HITL|
+|[**SOLID Aplicado a projetos de IA**](https://github.com/marcelozacha/SOLID_PYTHON)|S.O.L.I.D. em Python com exemplo de uso para Engenharia de IA e Engenharia de Software|
 
 
 🔗 **Mais projetos:** [github.com/marcelozacha](https://github.com/marcelozacha)
