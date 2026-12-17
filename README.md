@@ -15,6 +15,7 @@
 [![UTFPR](https://img.shields.io/badge/Mestrado-Intelig%C3%AAncia%20Computacional-005A9C?style=for-the-badge)](https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgi-multicampi)
 
 
+![](https://github-visitor-counter-tau.vercel.app/api?username=marcelozacha&displayMode=topCountries&maxflags=6&visitortype=percentage)
 
 <br/>
 
