@@ -15,8 +15,6 @@
 [![UTFPR](https://img.shields.io/badge/Mestrado-Intelig%C3%AAncia%20Computacional-005A9C?style=for-the-badge)](https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgi-multicampi)
 
 
-![](https://github-visitor-counter-tau.vercel.app/api?username=marcelozacha&displayMode=topCountries&maxflags=6&visitortype=percentage)
-
 <br/>
 
 *Construindo soluções que conectam software, dados e inteligência artificial.*
@@ -243,5 +241,5 @@ Minha experiência inclui iniciativas de tecnologia educacional, como **Aprimora
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Engenharia+de+Software+%26+Arquitetura;Especialista+em+IA+Aplicada+(UFPR);LLM%2C+RAG+%26+Sistemas+Multi-Agentes)](https://git.io/typing-svg)
 
-
+![](https://github-visitor-counter-tau.vercel.app/api?username=marcelozacha&displayMode=topCountries&maxflags=6&visitortype=percentage)
 </div>
